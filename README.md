@@ -13,6 +13,16 @@
 
 **Doomscroller** puts a small floating control on the right edge of your screen. Pick **2–12 apps** and set their order. Swipe right on the pill for the next app or left for the previous one. The list loops, so you can get back to the first app without opening Recents.
 
+## Screenshots
+
+<p align="center">
+  <a href="assets/home.png"><img src="assets/home.png" width="32%" alt="Home: choose apps for three slots or add another slot" /></a>
+  <a href="assets/settings.png"><img src="assets/settings.png" width="32%" alt="Settings: reorder apps and preview the pill’s opacity and thickness" /></a>
+  <a href="assets/permissions.png"><img src="assets/permissions.png" width="32%" alt="Permissions: allow the overlay and choose whether to enable notifications" /></a>
+  <br />
+  <sub>Home · Settings · Permissions — rendered on Android 16 with Robolectric. Tap a screen to enlarge.</sub>
+</p>
+
 ## Get started
 
 1. **Install** `app-debug.apk` from [Releases](https://github.com/V4TIME/Swipen-doomscrollen/releases/tag/v111). Open **Doomscroller**.
