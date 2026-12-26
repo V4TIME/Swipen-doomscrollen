@@ -1,39 +1,53 @@
 # Doomscroller user guide
 
-[Overview](../README.md) · [Download v111](https://github.com/V4TIME/Swipen-doomscrollen/releases/download/v111/app-debug.apk) · [Troubleshooting](#troubleshooting)
+[Home](../README.md) · [Setup](#set-up-your-first-loop) · [Help](#troubleshooting) · [Verify APK](#verify-the-download)
 
 ## Install on Android
 
-1. On a phone running Android 8.0 or later, open the [v111 release](https://github.com/V4TIME/Swipen-doomscrollen/releases/tag/v111) and choose **app-debug.apk** under **Assets**.
-2. Open the downloaded APK. If Android asks, allow your browser or file manager to install apps from this source. You can turn that permission off again after installation.
-3. Tap **Install** or **Update**, then **Open**. Look for **Doomscroller** with a silver switch and arrow on a black background.
+<img src="../assets/doomscroller.png" align="right" width="72" height="72" alt="Doomscroller launcher icon: a silver switch and arrow on black" />
+
+**[Download v111](https://github.com/V4TIME/Swipen-doomscrollen/releases/download/v111/app-debug.apk)** for Android 8.0 or later. Choose `app-debug.apk` for the silver switch icon (19.36 MB, signed debug build).
+
+On the [v111 release page](https://github.com/V4TIME/Swipen-doomscrollen/releases/tag/v111), `app-debug-original.apk` has the previous icon. You only need one APK. The ZIP and tar.gz archives contain the public repository files and cannot be installed on Android.
+
+1. [Check the download](#verify-the-download), then open the APK from **Downloads**.
+2. If Android asks, allow your browser or file manager to **Install unknown apps** from this source. You can turn this off again after installation.
+3. Tap **Install**, then **Open**.
+
+**Already using v111?** Open `app-debug.apk` and choose **Update** if prompted. Both builds use the same signing certificate and Android version number. Only the launcher artwork changed. If Android declines the update, you can keep the previous build. Uninstalling clears your local settings.
 
 ## Set up your first loop
 
-For a two-app loop, select a browser in the first slot and a notes app in the second. Remove the empty third slot. For a three-app loop, put a calculator in the third slot instead.
+1. Tap **Choose App 1** and select your browser. Choose a notes app for slot 2. **Search apps** accepts app names and package IDs.
+2. Tap the minus button **⊖** beside slot 3 for a two-app loop. This button appears once you’ve picked two apps. For a three-app loop, choose a calculator instead.
+3. Tap **Allow → Grant Overlay Permission**. In Android settings, enable **Appear on top** (also called **Display over other apps**) for Doomscroller, then return to the home screen in Doomscroller.
+4. Tap **Continue** to open your browser. Swipe right on the pill to open your notes. Swipe right again to open the calculator if you added one, or to return to the browser. Swipe left to reverse direction.
 
-- Tap a slot to choose or replace an app. **Search apps** matches names and package IDs. Choose a different app for each slot.
-- Use **Add App** to expand your list to 12. Open **Settings → Apps & Order** to move apps up or down.
-- Tap **Allow** on the home screen, then **Grant Overlay Permission**. Android may call this setting **Display over other apps**. Allow it for Doomscroller, then return to the app.
-- Tap **Continue**. The browser opens first. Swipe right on the pill to open Notes. With three apps, another right swipe opens Calculator. Swipe left to go back to Notes.
-
-Android controls whether an app resumes its last screen or opens a new one.
+To change the loop, tap a slot to replace an app or use **Add App** for up to 12 different apps. Move them up or down in **Settings → Apps & Order**. Android controls whether an app resumes its last screen or opens a new one.
 
 ## Fit the pill to your hand
 
-Drag the pill vertically to rest under your thumb. **Settings → Appearance → Center** puts it back in the middle. Start with the default **70% opacity**, **18 dp thickness** and **72 dp height**. Increasing the thickness makes the pill easier to grab.
+Drag the pill up or down until it sits under your thumb. **Settings → Appearance → Center** puts it back in the middle. If the pill is hard to grab, increase **Thickness** and check the live preview.
+
+| Setting | Range (default) |
+| :--- | :--- |
+| Opacity | 25–95% (70%) |
+| Thickness | 14–24 dp (18 dp) |
+| Height | 56–92 dp (72 dp) |
 
 In **Gestures & Buttons**, a shorter swipe distance takes less movement:
 
-| Preset | Distance | Try this when… |
-| :--- | ---: | :--- |
-| High | 18 dp | You have little room for a sideways swipe. |
-| Balanced | 26 dp | You want the default distance. |
-| Firm | 40 dp | Small movements accidentally switch apps. |
+| Preset | Swipe distance |
+| :--- | :--- |
+| High | 18 dp for short swipes. |
+| Balanced | 26 dp, the default. |
+| Firm | 40 dp to avoid accidental switches. |
 
-For precise control, use **Swipe Distance**. You can also disable **Tap Pill to Switch**, turn on **Prev / Next Mini Buttons**, or switch off **Haptic Feedback** and **Subtle UI Sounds** independently.
+Set **Swipe Distance** to any value from 16 to 56 dp. You can also disable **Tap Pill to Switch**, turn on **Prev / Next Mini Buttons**, or switch off **Haptic Feedback** and **Subtle UI Sounds** independently.
 
 ## Permissions
+
+Doomscroller needs overlay access to show the pill while other apps are open. Notifications are optional. The APK has no internet permission and uses neither an Accessibility Service nor screen recording.
 
 | Android setting or capability | What it does |
 | :--- | :--- |
@@ -47,31 +61,46 @@ To end a session, use **Stop** in the notification or disable **Show Floating Pi
 
 ## Troubleshooting
 
-| Symptom | What to check |
-| :--- | :--- |
-| **Continue** is disabled | Every visible slot needs a different, launchable app. After choosing two, remove any extra empty slots. Replace apps that Android marks disabled or unavailable. |
-| The pill is missing | Check **Appear on top** and **Show Floating Pill**. Try the launcher or another app: Android can suppress overlays on sensitive screens. |
-| A swipe is hard to trigger | Start on the pill. Try **High** sensitivity, a wider pill, or the mini buttons. |
-| Notification controls are missing | On Android 13+, check **Settings → Permissions → Notifications**. You can still stop the pill in Doomscroller. |
-| My selections disappear | Reselect two apps, close and reopen Doomscroller, then check whether the list survives. One Android 16 Robolectric test restored empty slots instead of the four saved selections. This hasn't been confirmed on a physical phone. |
+- **The file won’t install.** Check that the filename ends in `.apk`, the phone runs Android 8.0 or later and the [checksum matches](#verify-the-download). If Android reports a package conflict, check the installed app’s origin before removing anything.
+- **Continue is disabled.** Each visible slot needs a different, launchable app. Pick two apps, remove extra empty slots and replace any disabled or unavailable apps.
+- **The pill is missing.** Check **Appear on top** and **Show Floating Pill**. Try the launcher or another app: Android can hide overlays on sensitive screens.
+- **Swipes don’t register.** Start on the pill. Try **High** sensitivity, a wider pill or the mini buttons.
+- **Notification controls are missing.** On Android 13+, check **Settings → Permissions → Notifications**. You can still stop the pill in Doomscroller.
+- **My selections disappear.** Reselect two apps, close and reopen Doomscroller, then check the list. One Android 16 Robolectric test restored empty slots instead of four saved selections. This hasn’t been confirmed on a physical phone.
 
-If you can reproduce a problem, [report it](https://github.com/V4TIME/Swipen-doomscrollen/issues/new?template=bug.yml) with the Android version, phone model and steps. Keep personal information out of public issues.
+If the problem persists, [check existing issues](https://github.com/V4TIME/Swipen-doomscrollen/issues) or [report a bug](https://github.com/V4TIME/Swipen-doomscrollen/issues/new?template=bug.yml). Include your Android version, phone model and the steps that triggered it. Remove personal details from screenshots and logs before posting.
 
 ## Verify the download
 
-| v111 | Value |
-| :--- | :--- |
-| File | `app-debug.apk` · 19,355,970 bytes |
-| Package | `com.aistudio.swipelauncher.krmxpt` |
-| Android version name / code | `1.0.0` / `1` |
-| Build | Debug · APK Signature Scheme v2 |
-| Minimum / target Android | 8.0 (API 26) / 16 (API 36) |
-| Architectures | `arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64` |
-
-Calculate the file's SHA-256 using `sha256sum app-debug.apk` on Linux, `shasum -a 256 app-debug.apk` on macOS or `Get-FileHash .\app-debug.apk -Algorithm SHA256` in PowerShell. For v111, the result should match:
+Download [SHA256SUMS](https://github.com/V4TIME/Swipen-doomscrollen/releases/download/v111/SHA256SUMS) for the checksums of both v111 APKs. Compare the SHA-256 for **your filename**. The value for the current `app-debug.apk` is:
 
 ```text
 99dc16e0e22a1107c1f11d2db2c8ce8ae7051b86f80e0cc719ab0157701518c7
 ```
 
-If it differs, discard the file and download it again from the [release page](https://github.com/V4TIME/Swipen-doomscrollen/releases/tag/v111).
+**On Android**, if your file manager shows SHA-256 in the file details, compare all 64 characters. Uppercase and lowercase letters are equivalent.
+
+**On a computer**, open a terminal in the download folder and run the command for your system. Substitute `app-debug-original.apk` if you chose the previous icon.
+
+- Linux: `sha256sum app-debug.apk`
+- macOS: `shasum -a 256 app-debug.apk`
+- Windows PowerShell: `(Get-FileHash .\app-debug.apk -Algorithm SHA256).Hash`
+
+On Linux with GNU Coreutils, save `SHA256SUMS` beside the APK and run `sha256sum --check --ignore-missing SHA256SUMS` to check just the files you downloaded. Look for `app-debug.apk: OK` for the current build.
+
+**If the checksum differs, don’t install the file.** Delete it and download it again from the [release page](https://github.com/V4TIME/Swipen-doomscrollen/releases/tag/v111).
+
+## Build details
+
+- **File:** `app-debug.apk` · 19,355,970 bytes
+- **Package:** `com.aistudio.swipelauncher.krmxpt`
+- **Version:** v111 on GitHub, `1.0.0` (code `1`) on Android
+- **Build:** Debug · APK Signature Scheme v2
+- **Android:** Requires 8.0 (API 26) or later, targets 16 (API 36)
+- **Architectures:** `arm64-v8a`, `armeabi-v7a`, `x86`, `x86_64`
+
+With Android SDK Build Tools, run `apksigner verify --print-certs app-debug.apk`. The **signing certificate SHA-256** is the same for both APKs. It identifies the signer and is different from the file checksum above.
+
+```text
+c32eab9666db3cd9c2ae98e6932f04ed082d989b73a13e8dfd20d864e1326f51
+```

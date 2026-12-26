@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="244" height="50" viewBox="0 0 244 50" role="img" aria-labelledby="title">
+  <title id="title">Download APK · v111</title>
+  <rect x=".5" y=".5" width="243" height="49" rx="13" fill="#ff793e" stroke="#e6652c"/>
+  <g fill="none" stroke="#16120f" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M29 14v14m-6-6 6 6 6-6M19 29v3a3 3 0 0 0 3 3h14a3 3 0 0 0 3-3v-3"/>
+    <path d="M177 14v22" stroke-opacity=".28" stroke-width="1.5"/>
+  </g>
+  <g fill="#16120f" font-family="Arial, Helvetica, sans-serif" font-weight="bold" text-anchor="middle">
+    <text x="109" y="31" font-size="17" letter-spacing="-.3">Download APK</text>
+    <text x="209" y="30" font-size="15">v111</text>
+  </g>
+</svg>

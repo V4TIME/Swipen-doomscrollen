@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Install or update Doomscroller
+    url: https://github.com/V4TIME/Swipen-doomscrollen/blob/main/docs/guide.md#install-on-android
+    about: Choose the right APK, verify the download and set up your first two apps.
+  - name: Troubleshoot the floating pill
+    url: https://github.com/V4TIME/Swipen-doomscrollen/blob/main/docs/guide.md#troubleshooting
+    about: Check missing controls, swipe sensitivity and saved app selections.

@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Check [troubleshooting](https://github.com/V4TIME/Swipen-doomscrollen/blob/main/docs/guide.md#troubleshooting) first. Issues are public. Remove personal details from screenshots and logs.
+        Check [troubleshooting](https://github.com/V4TIME/Swipen-doomscrollen/blob/main/docs/guide.md#troubleshooting) and [existing issues](https://github.com/V4TIME/Swipen-doomscrollen/issues) first. Issues are public. Remove personal details from screenshots and logs.
   - type: input
     id: device
     attributes:
@@ -17,7 +17,8 @@ body:
     id: version
     attributes:
       label: Doomscroller release or app version
-      placeholder: v111 or 1.0.0
+      description: If you know the APK filename, include it. Both v111 builds show 1.0.0 in Android.
+      placeholder: v111, app-debug.apk
     validations:
       required: true
   - type: textarea
