@@ -12,8 +12,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/V4TIME/Swipen-doomscrollen/releases/tag/v111">Release notes</a> ·
-  <a href="docs/guide.md#verify-the-download">Verify APK</a> ·
+  <a href="https://v4time.github.io/Swipen-doomscrollen/#demo">Try the demo</a> ·
+  <a href="https://v4time.github.io/Swipen-doomscrollen/#verify">Verify APK</a> ·
   <a href="docs/guide.md">Guide</a>
 </p>
 
@@ -52,7 +52,7 @@ Prefer buttons? Enable **Prev / Next Mini Buttons** in Settings. You can also [a
 
 **Privacy.** Doomscroller works offline. The APK requests no internet permission, uses no Accessibility Service and does not record the screen. The app picker lists launchable apps. [Why the overlay is required](docs/guide.md#permissions).
 
-**Build.** GitHub calls this release **v111**. Android shows **1.0.0** (build **1**). Both APKs have the same app code and signing certificate. Choose `app-debug.apk` for the silver switch icon.
+**Build.** GitHub calls this release [v111](https://github.com/V4TIME/Swipen-doomscrollen/releases/tag/v111). Android shows **1.0.0** (build **1**). Both APKs have the same app code and signing certificate. Choose `app-debug.apk` for the silver switch icon. [Manual verification](docs/guide.md#verify-the-download).
 
 **Test limitation.** The Android 16 simulator lacked Android Keystore, so the saved-app test returned empty slots. This needs a physical-device check. [Troubleshoot missing selections](docs/guide.md#troubleshooting) or [report a bug](https://github.com/V4TIME/Swipen-doomscrollen/issues/new?template=bug.yml).
 

@@ -18,6 +18,8 @@ On the [v111 release page](https://github.com/V4TIME/Swipen-doomscrollen/release
 
 ## Set up your first loop
 
+[Try the floating pill in your browser](https://v4time.github.io/Swipen-doomscrollen/#demo) using three sample apps. Tap or swipe the pill to switch apps. Drag it vertically to move it. You can also use the arrow buttons.
+
 1. Tap **Choose App 1** and select your browser. Choose a notes app for slot 2. **Search apps** accepts app names and package IDs.
 2. Tap the minus button **⊖** beside slot 3 for a two-app loop. This button appears once you’ve picked two apps. For a three-app loop, choose a calculator instead.
 3. Tap **Allow → Grant Overlay Permission**. In Android settings, enable **Appear on top** (also called **Display over other apps**) for Doomscroller, then return to the home screen in Doomscroller.
@@ -71,6 +73,10 @@ To end a session, use **Stop** in the notification or disable **Show Floating Pi
 If the problem persists, [check existing issues](https://github.com/V4TIME/Swipen-doomscrollen/issues) or [report a bug](https://github.com/V4TIME/Swipen-doomscrollen/issues/new?template=bug.yml). Include your Android version, phone model and the steps that triggered it. Remove personal details from screenshots and logs before posting.
 
 ## Verify the download
+
+**In your browser:** Open the [APK checker](https://v4time.github.io/Swipen-doomscrollen/#verify) and choose your downloaded file. The browser calculates SHA-256 locally and tells you which v111 build matches. Your APK stays on your device.
+
+### Manual verification
 
 Download [SHA256SUMS](https://github.com/V4TIME/Swipen-doomscrollen/releases/download/v111/SHA256SUMS) for the checksums of both v111 APKs. Compare the SHA-256 for **your filename**. The value for the current `app-debug.apk` is:
 
