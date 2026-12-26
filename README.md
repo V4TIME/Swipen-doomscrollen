@@ -8,8 +8,10 @@
   &nbsp; · &nbsp; <a href="docs/guide.md">User guide</a>
   &nbsp; · &nbsp; <a href="https://github.com/V4TIME/Swipen-doomscrollen/issues/new/choose">Feedback</a>
   <br />
-  <sub>Android 8.0+ &nbsp; / &nbsp; 19.25 MB &nbsp; / &nbsp; Signed debug build</sub>
+  <sub>Android 8.0+ &nbsp; / &nbsp; 19.36 MB &nbsp; / &nbsp; Signed debug build</sub>
 </p>
+
+<img src="assets/doomscroller.png" align="left" width="68" height="68" alt="Doomscroller launcher icon: a silver switch and arrow on black" />
 
 **Doomscroller** puts a small floating control on the right edge of your screen. Pick **2–12 apps** and set their order. Swipe right on the pill for the next app or left for the previous one. The list loops, so you can get back to the first app without opening Recents.
 

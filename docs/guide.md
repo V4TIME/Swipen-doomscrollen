@@ -6,7 +6,7 @@
 
 1. On a phone running Android 8.0 or later, open the [v111 release](https://github.com/V4TIME/Swipen-doomscrollen/releases/tag/v111) and choose **app-debug.apk** under **Assets**.
 2. Open the downloaded APK. If Android asks, allow your browser or file manager to install apps from this source. You can turn that permission off again after installation.
-3. Tap **Install**, then **Open**. The app appears in your launcher as **Doomscroller**.
+3. Tap **Install** or **Update**, then **Open**. Look for **Doomscroller** with a silver switch and arrow on a black background.
 
 ## Set up your first loop
 
@@ -61,7 +61,7 @@ If you can reproduce a problem, [report it](https://github.com/V4TIME/Swipen-doo
 
 | v111 | Value |
 | :--- | :--- |
-| File | `app-debug.apk` · 19,247,710 bytes |
+| File | `app-debug.apk` · 19,355,970 bytes |
 | Package | `com.aistudio.swipelauncher.krmxpt` |
 | Android version name / code | `1.0.0` / `1` |
 | Build | Debug · APK Signature Scheme v2 |
@@ -71,7 +71,7 @@ If you can reproduce a problem, [report it](https://github.com/V4TIME/Swipen-doo
 Calculate the file's SHA-256 using `sha256sum app-debug.apk` on Linux, `shasum -a 256 app-debug.apk` on macOS or `Get-FileHash .\app-debug.apk -Algorithm SHA256` in PowerShell. For v111, the result should match:
 
 ```text
-6be452db5241be77126d00649164bc9027ce3af1e2d1ddaee68b1c7aefbfb1c2
+99dc16e0e22a1107c1f11d2db2c8ce8ae7051b86f80e0cc719ab0157701518c7
 ```
 
 If it differs, discard the file and download it again from the [release page](https://github.com/V4TIME/Swipen-doomscrollen/releases/tag/v111).
