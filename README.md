@@ -54,7 +54,7 @@ Prefer buttons? Enable **Prev / Next Mini Buttons** in Settings. You can also [a
 
 **Build.** GitHub calls this release **v111**. Android shows **1.0.0** (build **1**). Both APKs have the same app code and signing certificate. Choose `app-debug.apk` for the silver switch icon.
 
-**Known issue.** One Android 16 simulation restored empty slots instead of four saved apps. [Troubleshoot missing selections](docs/guide.md#troubleshooting) or [report a bug](https://github.com/V4TIME/Swipen-doomscrollen/issues/new?template=bug.yml).
+**Test limitation.** The Android 16 simulator lacked Android Keystore, so the saved-app test returned empty slots. This needs a physical-device check. [Troubleshoot missing selections](docs/guide.md#troubleshooting) or [report a bug](https://github.com/V4TIME/Swipen-doomscrollen/issues/new?template=bug.yml).
 
 ---
 
@@ -64,6 +64,6 @@ Prefer buttons? Enable **Prev / Next Mini Buttons** in Settings. You can also [a
   <a href="https://github.com/V4TIME/Swipen-doomscrollen/releases">Releases</a>
 </p>
 
-Doomscroller is **closed source**. The [MIT license](LICENSE) covers the repository documentation. GitHub’s source archives contain the public docs, images and support files only.
+Doomscroller is **closed source**. The [MIT license](LICENSE) covers the repository documentation. GitHub’s source archives contain the public website, docs, images and support files only.
 
 <p align="center"><sub>നിങ്ങൾക്ക് ഒരു തലയിണ ഉണ്ടെങ്കിൽ ഈ ആപ്പ് ഉപയോഗിക്കുക</sub></p>

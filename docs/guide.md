@@ -66,7 +66,7 @@ To end a session, use **Stop** in the notification or disable **Show Floating Pi
 - **The pill is missing.** Check **Appear on top** and **Show Floating Pill**. Try the launcher or another app: Android can hide overlays on sensitive screens.
 - **Swipes don’t register.** Start on the pill. Try **High** sensitivity, a wider pill or the mini buttons.
 - **Notification controls are missing.** On Android 13+, check **Settings → Permissions → Notifications**. You can still stop the pill in Doomscroller.
-- **My selections disappear.** Reselect two apps, close and reopen Doomscroller, then check the list. One Android 16 Robolectric test restored empty slots instead of four saved selections. This hasn’t been confirmed on a physical phone.
+- **My selections disappear.** Reselect two apps, close and reopen Doomscroller, then check the list. If it resets, note whether other settings such as pill thickness also reset. The Android 16 Robolectric test environment lacked Android Keystore and returned empty slots instead of four saved apps. This hasn’t been confirmed on a physical phone.
 
 If the problem persists, [check existing issues](https://github.com/V4TIME/Swipen-doomscrollen/issues) or [report a bug](https://github.com/V4TIME/Swipen-doomscrollen/issues/new?template=bug.yml). Include your Android version, phone model and the steps that triggered it. Remove personal details from screenshots and logs before posting.
 
